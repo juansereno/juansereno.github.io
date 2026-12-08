@@ -7,6 +7,20 @@ nav: true
 nav_order: 3
 ---
 
+### Time-constrained MPC approach for switched nonlinear systems: applications to socio-biomedical problems
+
+<p class="post-meta">December 8, 2026 · Lab seminar · Faculty of Electrical Engineering and Applied Computing, University of Dubrovnik, Dubrovnik, Croatia · <a href="https://doi.org/10.1109/LCSYS.2025.3577236">paper</a></p>
+
+In our lab seminar I first gave an introduction to Model Predictive Control (MPC), showing how a receding-horizon policy turns open-loop optimal control into feedback control. I then presented my work on time-constrained MPC for switched nonlinear systems, applied to the design of public health policies and the scheduling of evolutionary therapies under practical limits on how long each intervention can last.
+
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">{% include figure.liquid loading="lazy" path="assets/img/talks/DBV26-seminar-01.jpg" class="img-fluid rounded z-depth-1" alt="Photo from the seminar" zoomable=true %}</div>
+  <div class="col-sm mt-3 mt-md-0">{% include figure.liquid loading="lazy" path="assets/img/talks/DBV26-seminar-02.jpg" class="img-fluid rounded z-depth-1" alt="Photo from the seminar" zoomable=true %}</div>
+</div>
+<div class="caption">Lab seminar, Faculty of Electrical Engineering and Applied Computing, University of Dubrovnik, December 2026.</div>
+
+---
+
 ### Adaptive Observers for Medical Digital Twins: A Framework for Personalized Medicine
 
 <p class="post-meta">October 26, 2026 · Invited talk · Semana IEIC 2026, Facultad de Minas, Universidad Nacional de Colombia, Medellín, Colombia · <a href="{{ '/assets/pdf/slides/SIEIC_Sereno_Talk_26_beamer.pdf' | relative_url }}">slides</a></p>
